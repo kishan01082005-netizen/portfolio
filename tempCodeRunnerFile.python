@@ -1,0 +1,14 @@
+def expandString(S):
+    S = "abcaba"
+    dict={}
+    output=" "
+    for i in range(1, len(S)):
+        if S[i] not in dict:
+            dict[S[i]] = i
+            output += S[i]*i
+            output+="-"
+        else:
+            output+=dict[S[i]]*S[i]
+            output+="-"
+    print(output)            
+        
